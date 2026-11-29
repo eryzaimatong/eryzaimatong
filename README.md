@@ -65,7 +65,6 @@ The selfie never leaves the phone: only derived numbers are sent. I set a fairne
 
 - 🧪 Making my model evaluations stricter: held-out splits, calibration and error analysis
 - 📈 Finishing the BALIK-SUKI return-analysis case study
-- ☁️ Working toward AWS Cloud Practitioner
 - 🌐 Studying data science and AI in the GCI World program (University of Tokyo, Matsuo–Iwasawa Laboratory)
 
 ## 🌱 Beyond the code
